@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs and caches
+*.log
+.pnpm-store/
+**/.pnpm-store/
+.turbo/
+coverage/
+
+# Local reference corpus. Keep licensed/source documents local unless explicitly cleared for public release.
+docs/
+
+# TypeScript / generated framework files
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

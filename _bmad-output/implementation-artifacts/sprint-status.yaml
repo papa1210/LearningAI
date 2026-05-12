@@ -1,0 +1,88 @@
+# generated: 2026-05-12
+# last_updated: 2026-05-12
+# project: Learning AI Agent
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog -> in-progress: Automatically when first story is created (via create-story)
+#   - in-progress -> done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-05-12
+last_updated: 2026-05-12
+project: Learning AI Agent
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-scaffold-the-pilot-web-app-foundation: done
+  1-2-implement-pilot-authentication-and-role-aware-access: backlog
+  1-3-capture-learner-profile-and-language-preference: backlog
+  1-4-present-mvp-outcome-scope-and-safety-boundaries: backlog
+  1-5-build-the-guided-workspace-app-shell: backlog
+  epic-1-retrospective: optional
+  epic-2: backlog
+  2-1-seed-the-guided-curriculum-structure: backlog
+  2-2-implement-module-map-and-next-recommended-step: backlog
+  2-3-persist-learning-progress-and-resume-position: backlog
+  2-4-deliver-lesson-content-with-domain-interpretation-prompts: backlog
+  2-5-provide-curated-resources-and-bilingual-terminology-support: backlog
+  epic-2-retrospective: optional
+  epic-3: backlog
+  3-1-index-the-controlled-reference-corpus: backlog
+  3-2-show-tutor-corpus-visibility-to-learners: backlog
+  3-3-build-context-aware-tutor-message-endpoint: backlog
+  3-4-implement-context-tutor-panel-chat-experience: backlog
+  3-5-provide-source-aware-and-unsupported-tutor-answers: backlog
+  3-6-capture-tutor-feedback-and-flagged-responses: backlog
+  epic-3-retrospective: optional
+  epic-4: backlog
+  4-1-define-notebook-exercise-metadata-and-links: backlog
+  4-2-implement-notebook-handoff-panel: backlog
+  4-3-track-notebook-checkpoints-and-exercise-completion: backlog
+  4-4-provide-notebook-setup-and-dataset-loading-recovery: backlog
+  4-5-provide-model-execution-and-metric-interpretation-recovery: backlog
+  epic-4-retrospective: optional
+  epic-5: backlog
+  5-1-present-petrobras-3w-capstone-dataset-path: backlog
+  5-2-implement-capstone-progress-rail-and-checklist: backlog
+  5-3-record-model-comparison-evidence: backlog
+  5-4-capture-threshold-metric-and-tradeoff-rationale: backlog
+  5-5-capture-limitations-and-expert-validation-notes: backlog
+  5-6-build-and-submit-final-capstone-artifact-summary: backlog
+  epic-5-retrospective: optional
+  epic-6: backlog
+  6-1-build-product-owner-pilot-review-dashboard: backlog
+  6-2-implement-pilot-review-table-and-blocker-signals: backlog
+  6-3-review-tutor-feedback-and-grounding-signals: backlog
+  6-4-review-submitted-capstone-artifact-summaries: backlog
+  6-5-capture-learner-feedback-and-mvp-validation-notes: backlog
+  epic-6-retrospective: optional
